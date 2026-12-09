@@ -471,10 +471,9 @@ def render_query_tab() -> None:
         return
 
     st.caption(
-        "Live input runs an experimental DBpedia prototype using lightweight lexical relation planning and "
-        "conservative abstention criteria to avoid injecting unsupported triples, so arbitrary custom questions "
-        "frequently return empty or abstained results. To reliably inspect recovery and abstention behavior, "
-        "run the reproducible medical examples (or verified presets) above first."
+        "Live input uses experimental DBpedia relation planning and conservative acceptance criteria. "
+        "Some questions may return no result. To inspect recovery and abstention behavior, "
+        "select a reproducible medical example or a verified preset above."
     )
     st.radio("Input mode", ("Natural-language question", "SPARQL query"), horizontal=True, key="query_mode")
     st.text_input(
