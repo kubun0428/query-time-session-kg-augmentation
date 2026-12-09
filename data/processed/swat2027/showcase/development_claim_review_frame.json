@@ -1,0 +1,354 @@
+{
+  "claims": [
+    {
+      "blind_id": "01cc5b97b5d6",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Electrochemical_skin_conductance"
+      ],
+      "disease_label": "Dysautonomia",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "The best way to make a diagnosis includes a range of testing, notably an autonomic reflex screen, tilt table test , and testing of the sudomotor response ( ESC , QSART or thermoregulatory sweat test).Additional tests and examinations to diagnose dysautonomia include:",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_source_version": "1369099640",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-001-diagnostic_examination",
+      "object_text": "ESC",
+      "property_id": "P923",
+      "relation_concept": "diagnostic_examination",
+      "relation_description": "examination or test used to diagnose the disease",
+      "relation_label": "medical examination",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q107969990"
+    },
+    {
+      "blind_id": "8bd082d1f99c",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Sudomotor"
+      ],
+      "disease_label": "Dysautonomia",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "The best way to make a diagnosis includes a range of testing, notably an autonomic reflex screen, tilt table test , and testing of the sudomotor response ( ESC , QSART or thermoregulatory sweat test).Additional tests and examinations to diagnose dysautonomia include:",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_source_version": "1369099640",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-001-diagnostic_examination",
+      "object_text": "sudomotor",
+      "property_id": "P923",
+      "relation_concept": "diagnostic_examination",
+      "relation_description": "examination or test used to diagnose the disease",
+      "relation_label": "medical examination",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q7633918"
+    },
+    {
+      "blind_id": "2b878ba6bbe8",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Tilt_table_test"
+      ],
+      "disease_label": "Dysautonomia",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "The best way to make a diagnosis includes a range of testing, notably an autonomic reflex screen, tilt table test , and testing of the sudomotor response ( ESC , QSART or thermoregulatory sweat test).Additional tests and examinations to diagnose dysautonomia include:",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_source_version": "1369099640",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-001-diagnostic_examination",
+      "object_text": "tilt table test",
+      "property_id": "P923",
+      "relation_concept": "diagnostic_examination",
+      "relation_description": "examination or test used to diagnose the disease",
+      "relation_label": "medical examination",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q1742390"
+    },
+    {
+      "blind_id": "06a37c7eda36",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Symptomatic_treatment"
+      ],
+      "disease_label": "Dysautonomia",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Symptomatic treatment is available for many symptoms associated with dysautonomia, and some disease processes can be directly treated.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+      "evidence_source_version": "1369099640",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-001-treatment",
+      "object_text": "Symptomatic treatment",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q621558"
+    },
+    {
+      "blind_id": "3241f9fb99bc",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Bisphosphonate"
+      ],
+      "disease_label": "Heterotopic ossification",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Bisphosphonates are the FDA approved medication for prevention and treatment of heterotopic ossification; they work by preventing bone growth in joints and soft tissues.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_source_version": "1366889845",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-004-treatment",
+      "object_text": "Bisphosphonates",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q412205"
+    },
+    {
+      "blind_id": "d34aebec7400",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Radiation_therapy"
+      ],
+      "disease_label": "Heterotopic ossification",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Prophylactic radiation therapy for the prevention of heterotopic ossification has been employed since the 1970s.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_source_version": "1366889845",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-004-treatment",
+      "object_text": "radiation therapy",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q180507"
+    },
+    {
+      "blind_id": "5dd104b371c1",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Range_of_motion"
+      ],
+      "disease_label": "Heterotopic ossification",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "For managing heterotopic ossification, there are mixed reviews in the literature about the success and efficacy of physical therapy (PT) and passive range of motion (PROM).",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_source_version": "1366889845",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-004-treatment",
+      "object_text": "range of motion",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q494478"
+    },
+    {
+      "blind_id": "220e937ea4c0",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Surgery"
+      ],
+      "disease_label": "Heterotopic ossification",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "The only curative treatment is surgical resection when possible depending on location and size of the heterotopic ossification.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Heterotopic_ossification",
+      "evidence_source_version": "1366889845",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-004-treatment",
+      "object_text": "surgical resection",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q40821"
+    },
+    {
+      "blind_id": "8eb92bc1670a",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Dizziness"
+      ],
+      "disease_label": "Stroke",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Stroke",
+      "evidence_source_version": "1371851004",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-010-symptom",
+      "object_text": "dizziness",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q10916362"
+    },
+    {
+      "blind_id": "7e9cd10fc4d7",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Central_facial_palsy"
+      ],
+      "disease_label": "Stroke",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Stroke",
+      "evidence_source_version": "1371851004",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-010-symptom",
+      "object_text": "facial drooping",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q5062095"
+    },
+    {
+      "blind_id": "dd5a8329fd21",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Homonymous_hemianopsia"
+      ],
+      "disease_label": "Stroke",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Stroke",
+      "evidence_source_version": "1371851004",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-010-symptom",
+      "object_text": "loss of vision to one side",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q2624988"
+    },
+    {
+      "blind_id": "ecfe8eb3ddea",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Receptive_aphasia"
+      ],
+      "disease_label": "Stroke",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Stroke",
+      "evidence_source_version": "1371851004",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-010-symptom",
+      "object_text": "problems understanding",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q1741331"
+    },
+    {
+      "blind_id": "069a3c44b79d",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Expressive_aphasia"
+      ],
+      "disease_label": "Stroke",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Stroke",
+      "evidence_source_version": "1371851004",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-010-symptom",
+      "object_text": "speaking",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q923164"
+    },
+    {
+      "blind_id": "14a3c010ec9b",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Oral_rehydration_therapy"
+      ],
+      "disease_label": "Cholera",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Cholera",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "In most cases, cholera can be successfully treated with oral rehydration therapy (ORT), which is highly effective, safe, and simple to administer.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Cholera",
+      "evidence_source_version": "1371553134",
+      "first_author_review_batch": "original_showcase_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-013-treatment",
+      "object_text": "oral rehydration therapy",
+      "property_id": "P2176",
+      "relation_concept": "treatment",
+      "relation_description": "drug, procedure, or therapy used to treat the disease",
+      "relation_label": "drug or therapy used for treatment",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q1381652"
+    },
+    {
+      "blind_id": "ff7ab650f30c",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Genetic_testing"
+      ],
+      "disease_label": "Lipid storage disorder",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Lipid_storage_disorder",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "These tests include clinical examination, biopsy, genetic testing , molecular analysis of cells or tissues, and enzyme assays.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Lipid_storage_disorder",
+      "evidence_source_version": "1262922398",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-027-diagnostic_examination",
+      "object_text": "genetic testing",
+      "property_id": "P923",
+      "relation_concept": "diagnostic_examination",
+      "relation_description": "examination or test used to diagnose the disease",
+      "relation_label": "medical examination",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q285223"
+    },
+    {
+      "blind_id": "f3c34f558a2a",
+      "dbpedia_uris": [
+        "http://dbpedia.org/resource/Cough"
+      ],
+      "disease_label": "Malignant histiocytosis",
+      "disease_wikipedia_uri": "http://en.wikipedia.org/wiki/Malignant_histiocytosis",
+      "evidence_retrieval_method": "entity_page_anchor",
+      "evidence_sentence": "Signs and symptoms include cough , loss of appetite, weight loss, anemia, and difficulty breathing.",
+      "evidence_source_uri": "https://en.wikipedia.org/wiki/Malignant_histiocytosis",
+      "evidence_source_version": "1356629091",
+      "first_author_review_batch": "additional_development_review",
+      "first_author_review_status": "completed",
+      "frame_id": "medical-042-symptom",
+      "object_text": "cough",
+      "property_id": "P780",
+      "relation_concept": "symptom",
+      "relation_description": "sign or symptom associated with the disease",
+      "relation_label": "symptom or sign",
+      "wikidata_uri": "http://www.wikidata.org/entity/Q35805"
+    }
+  ],
+  "performance_interpretation": "development-output manual review; not held-out performance or clinical validity",
+  "schema_version": "swat4hcls-development-claim-review-frame-v1",
+  "scope": "all_auto_confirmed_claims_from_frozen_development_run",
+  "source": {
+    "details_path": "data/results/swat2027/medical-application/wikipedia-recorded-training-dev-v11-e040-object-role-guard/details.json",
+    "details_sha256": "debcb417a0680334029822ffc9c468091b229a0e1608df2a18b90bcf8b615327",
+    "existing_first_author_review_path": "data/processed/swat2027/showcase/first_author_full_development_review.json",
+    "existing_first_author_review_sha256": "c093f6b2e381160091c5f6d3c2484ee66da9dd2e6c3e49c3382a626c5c6e5b5f"
+  },
+  "summary": {
+    "auto_confirmed_claims": 16,
+    "first_author_review_completed": 16,
+    "first_author_review_pending": 0
+  }
+}

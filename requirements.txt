@@ -1,0 +1,12 @@
+requests
+SPARQLWrapper
+transformers
+torch
+sentence-transformers
+scikit-learn
+lxml
+rdflib>=7.0,<8
+python-docx>=1.1,<2
+pandas
+streamlit==1.61.0
+starlette==0.50.0

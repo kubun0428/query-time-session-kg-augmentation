@@ -1,0 +1,11 @@
+{
+  "class_count": 760,
+  "index_path": "data/processed/swat2027/ontology/dbpedia_2016-10_index.json",
+  "index_sha256": "57a0ad0bbf70ba0d2b3ec43846b0242a6dafac9d329d079cb83cc01f5f4b7ff0",
+  "profile_count": 2865,
+  "schema_version": "ontology-manifest-v1",
+  "snapshot_id": "dbpedia-2016-10-a0ca30c8f25c",
+  "source_id": "dbpedia-2016-10",
+  "source_sha256": "a0ca30c8f25cf2d2957639dcad4fd1115f37a856d6d542fd50bba3bf9fa6bf9f",
+  "source_uri": "https://downloads.dbpedia.org/2016-10/dbpedia_2016-10.owl"
+}

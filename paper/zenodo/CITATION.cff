@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this demonstration artifact, please cite the accompanying SWAT4HCLS poster/demonstration paper."
+title: "Evidence-Preserving Query-Time Knowledge Graph Augmentation: SWAT4HCLS Demonstration Artifact"
+type: dataset
+authors:
+  - family-names: Lee
+    given-names: Jihee
+    orcid: "https://orcid.org/0009-0006-3721-2885"
+    affiliation: Korea University
+  - family-names: Park
+    given-names: Seongbin
+    affiliation: Korea University
+version: "1.0.0"
+date-released: "2026-09-05"
+license: CC-BY-SA-4.0
+url: "https://query-time-kg-augmentation.streamlit.app/"

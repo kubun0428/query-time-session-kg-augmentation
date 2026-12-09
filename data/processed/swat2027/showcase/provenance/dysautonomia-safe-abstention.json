@@ -1,0 +1,18 @@
+{
+  "baseline_source": null,
+  "claims": [],
+  "lodqa_terms": [
+    "lodqa:alignedObject"
+  ],
+  "named_graph": "urn:lodqa:showcase:dysautonomia-safe-abstention",
+  "prov_o_terms": [
+    "prov:Entity",
+    "prov:Activity",
+    "prov:wasDerivedFrom",
+    "prov:wasGeneratedBy",
+    "prov:used",
+    "prov:generatedAtTime",
+    "prov:endedAtTime"
+  ],
+  "schema_version": "showcase-provenance-v1"
+}

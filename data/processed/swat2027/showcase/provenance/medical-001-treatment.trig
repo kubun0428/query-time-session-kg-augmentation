@@ -1,0 +1,23 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:medical-001-treatment> {
+  <http://www.wikidata.org/entity/Q620639> <http://www.wikidata.org/prop/direct/P2176> <http://www.wikidata.org/entity/Q621558> .
+  <urn:lodqa:claim:0d953b833f24da74af7b> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q620639> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P2176> ;
+    rdf:object <http://www.wikidata.org/entity/Q621558> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Symptomatic_treatment> ;
+    prov:generatedAtTime "2026-09-04T16:12:41.467039+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:0d953b833f24da74af7b> .
+  <urn:lodqa:activity:0d953b833f24da74af7b> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:41.467039+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-c248dba1dc9cfdae> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Dysautonomia> ;
+    lodqa:sourceVersion "1369099640" ;
+    lodqa:sentence "Symptomatic treatment is available for many symptoms associated with dysautonomia, and some disease processes can be directly treated." .
+  <urn:lodqa:claim:0d953b833f24da74af7b> prov:wasDerivedFrom <urn:lodqa:evidence:ev-c248dba1dc9cfdae> .
+  <urn:lodqa:activity:0d953b833f24da74af7b> prov:used <urn:lodqa:evidence:ev-c248dba1dc9cfdae> .
+}

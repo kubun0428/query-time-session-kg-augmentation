@@ -1,0 +1,5 @@
+[theme]
+primaryColor = "#1F3A5F"
+
+[client]
+toolbarMode = "viewer"

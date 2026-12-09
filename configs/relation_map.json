@@ -1,0 +1,13 @@
+{
+  "birth place": "dbo:birthPlace",
+  "birthplace": "dbo:birthPlace",
+  "born": "dbo:birthPlace",
+  "birth": "dbo:birthPlace",
+  "birth country": "dbo:birthPlace|dbo:country",
+  "birth nation": "dbo:birthPlace|dbo:country",
+  "death place": "dbo:deathPlace",
+  "deathplace": "dbo:deathPlace",
+  "spouse": "dbo:spouse",
+  "wife": "dbo:spouse",
+  "husband": "dbo:spouse"
+}

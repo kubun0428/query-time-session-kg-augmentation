@@ -1,0 +1,49 @@
+{
+  "baseline_source": null,
+  "claims": [
+    {
+      "activity_ended_at": "2026-09-04T16:12:41.596865+00:00",
+      "aligned_object_uris": [
+        "http://dbpedia.org/resource/Electrochemical_skin_conductance"
+      ],
+      "claim_id": "urn:lodqa:claim:4ac0b9f38caa3b0ac001",
+      "evidence_entities": [
+        "urn:lodqa:evidence:ev-4329be1b1b57ec01"
+      ],
+      "generated_at": "2026-09-04T16:12:41.596865+00:00",
+      "generation_activity": "urn:lodqa:activity:4ac0b9f38caa3b0ac001",
+      "object_uri": "http://www.wikidata.org/entity/Q107969990",
+      "predicate_uri": "http://www.wikidata.org/prop/direct/P923",
+      "subject_uri": "http://www.wikidata.org/entity/Q620639"
+    },
+    {
+      "activity_ended_at": "2026-09-04T16:12:41.597129+00:00",
+      "aligned_object_uris": [
+        "http://dbpedia.org/resource/Tilt_table_test"
+      ],
+      "claim_id": "urn:lodqa:claim:bcd8fcb2d15b331c5cda",
+      "evidence_entities": [
+        "urn:lodqa:evidence:ev-944c90b1979f4356"
+      ],
+      "generated_at": "2026-09-04T16:12:41.597129+00:00",
+      "generation_activity": "urn:lodqa:activity:bcd8fcb2d15b331c5cda",
+      "object_uri": "http://www.wikidata.org/entity/Q1742390",
+      "predicate_uri": "http://www.wikidata.org/prop/direct/P923",
+      "subject_uri": "http://www.wikidata.org/entity/Q620639"
+    }
+  ],
+  "lodqa_terms": [
+    "lodqa:alignedObject"
+  ],
+  "named_graph": "urn:lodqa:showcase:medical-001-diagnostic_examination",
+  "prov_o_terms": [
+    "prov:Entity",
+    "prov:Activity",
+    "prov:wasDerivedFrom",
+    "prov:wasGeneratedBy",
+    "prov:used",
+    "prov:generatedAtTime",
+    "prov:endedAtTime"
+  ],
+  "schema_version": "showcase-provenance-v1"
+}

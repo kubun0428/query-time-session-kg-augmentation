@@ -1,0 +1,23 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:medical-013-treatment> {
+  <http://www.wikidata.org/entity/Q12090> <http://www.wikidata.org/prop/direct/P2176> <http://www.wikidata.org/entity/Q1381652> .
+  <urn:lodqa:claim:b9424766aced42123a7b> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q12090> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P2176> ;
+    rdf:object <http://www.wikidata.org/entity/Q1381652> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Oral_rehydration_therapy> ;
+    prov:generatedAtTime "2026-09-04T16:12:42.080156+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:b9424766aced42123a7b> .
+  <urn:lodqa:activity:b9424766aced42123a7b> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:42.080156+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-0a3bca96e0793f61> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Cholera> ;
+    lodqa:sourceVersion "1371553134" ;
+    lodqa:sentence "In most cases, cholera can be successfully treated with oral rehydration therapy (ORT), which is highly effective, safe, and simple to administer." .
+  <urn:lodqa:claim:b9424766aced42123a7b> prov:wasDerivedFrom <urn:lodqa:evidence:ev-0a3bca96e0793f61> .
+  <urn:lodqa:activity:b9424766aced42123a7b> prov:used <urn:lodqa:evidence:ev-0a3bca96e0793f61> .
+}

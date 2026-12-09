@@ -1,0 +1,15 @@
+SWAT4HCLS 2027 demonstration artifact licensing and attribution
+
+The structured demonstration bundle, review frame, manifests, and author-created
+provenance serializations are released under Creative Commons Attribution-ShareAlike
+4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Evidence sentences reproduced from English Wikipedia remain subject to Wikipedia's
+CC BY-SA terms. Each evidence record retains its source page URL and available
+revision or source-version identifier for attribution. Wikidata structured data is
+available under CC0. DBpedia and W3C identifiers are referenced as identifiers; this
+artifact does not relicense their source datasets or standards.
+
+The repository software is not included in this data ZIP and remains governed by
+the repository LICENSE.

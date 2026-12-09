@@ -1,0 +1,49 @@
+{
+  "baseline_source": null,
+  "claims": [
+    {
+      "activity_ended_at": "2026-09-04T16:12:42.034932+00:00",
+      "aligned_object_uris": [
+        "http://dbpedia.org/resource/Dizziness"
+      ],
+      "claim_id": "urn:lodqa:claim:58347dec7957b3dc54d2",
+      "evidence_entities": [
+        "urn:lodqa:evidence:ev-f45bb7daa8b8db46"
+      ],
+      "generated_at": "2026-09-04T16:12:42.034932+00:00",
+      "generation_activity": "urn:lodqa:activity:58347dec7957b3dc54d2",
+      "object_uri": "http://www.wikidata.org/entity/Q10916362",
+      "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+      "subject_uri": "http://www.wikidata.org/entity/Q12202"
+    },
+    {
+      "activity_ended_at": "2026-09-04T16:12:42.034781+00:00",
+      "aligned_object_uris": [
+        "http://dbpedia.org/resource/Homonymous_hemianopsia"
+      ],
+      "claim_id": "urn:lodqa:claim:829522c69fae988b43ba",
+      "evidence_entities": [
+        "urn:lodqa:evidence:ev-cc6e2d74ea9aae72"
+      ],
+      "generated_at": "2026-09-04T16:12:42.034781+00:00",
+      "generation_activity": "urn:lodqa:activity:829522c69fae988b43ba",
+      "object_uri": "http://www.wikidata.org/entity/Q2624988",
+      "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+      "subject_uri": "http://www.wikidata.org/entity/Q12202"
+    }
+  ],
+  "lodqa_terms": [
+    "lodqa:alignedObject"
+  ],
+  "named_graph": "urn:lodqa:showcase:medical-010-symptom",
+  "prov_o_terms": [
+    "prov:Entity",
+    "prov:Activity",
+    "prov:wasDerivedFrom",
+    "prov:wasGeneratedBy",
+    "prov:used",
+    "prov:generatedAtTime",
+    "prov:endedAtTime"
+  ],
+  "schema_version": "showcase-provenance-v1"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "swat4hcls-showcase-human-review-v1",
+  "review_scope": "all_auto_confirmed_claims_from_frozen_development_run",
+  "performance_interpretation": "development-output manual review; not held-out performance or clinical validity",
+  "reviewer": {
+    "name": "Jihee Lee",
+    "role": "first_author"
+  },
+  "review_date": "2026-09-04",
+  "status": "completed",
+  "retention_policy": "Retain only claims labelled supports, correct, correct for evidence, Wikidata URI, and DBpedia URI respectively.",
+  "source_artifacts": [
+    "paper/swat4hcls2027_showcase_review.md",
+    "paper/swat4hcls2027_additional_first_author_review.md"
+  ],
+  "claims": [
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-001-diagnostic_examination",
+      "object_text": "ESC",
+      "object_uri": "http://www.wikidata.org/entity/Q107969990",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-001-diagnostic_examination",
+      "object_text": "sudomotor",
+      "object_uri": "http://www.wikidata.org/entity/Q7633918",
+      "evidence_support": "does_not_support",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-001-diagnostic_examination",
+      "object_text": "tilt table test",
+      "object_uri": "http://www.wikidata.org/entity/Q1742390",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-001-treatment",
+      "object_text": "Symptomatic treatment",
+      "object_uri": "http://www.wikidata.org/entity/Q621558",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-004-treatment",
+      "object_text": "Bisphosphonates",
+      "object_uri": "http://www.wikidata.org/entity/Q412205",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-004-treatment",
+      "object_text": "radiation therapy",
+      "object_uri": "http://www.wikidata.org/entity/Q180507",
+      "evidence_support": "ambiguous",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-004-treatment",
+      "object_text": "range of motion",
+      "object_uri": "http://www.wikidata.org/entity/Q494478",
+      "evidence_support": "ambiguous",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-004-treatment",
+      "object_text": "surgical resection",
+      "object_uri": "http://www.wikidata.org/entity/Q40821",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "incorrect",
+      "dbpedia_uri_identity": "incorrect",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-010-symptom",
+      "object_text": "problems understanding",
+      "object_uri": "http://www.wikidata.org/entity/Q1741331",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "uncertain",
+      "dbpedia_uri_identity": "uncertain",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-010-symptom",
+      "object_text": "facial drooping",
+      "object_uri": "http://www.wikidata.org/entity/Q5062095",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "incorrect",
+      "dbpedia_uri_identity": "incorrect",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-010-symptom",
+      "object_text": "loss of vision to one side",
+      "object_uri": "http://www.wikidata.org/entity/Q2624988",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-010-symptom",
+      "object_text": "speaking",
+      "object_uri": "http://www.wikidata.org/entity/Q923164",
+      "evidence_support": "does_not_support",
+      "wikidata_uri_identity": "incorrect",
+      "dbpedia_uri_identity": "incorrect",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-010-symptom",
+      "object_text": "dizziness",
+      "object_uri": "http://www.wikidata.org/entity/Q10916362",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "original_showcase_review",
+      "case_id": "medical-013-treatment",
+      "object_text": "oral rehydration therapy",
+      "object_uri": "http://www.wikidata.org/entity/Q1381652",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-027-diagnostic_examination",
+      "object_text": "genetic testing",
+      "object_uri": "http://www.wikidata.org/entity/Q285223",
+      "evidence_support": "ambiguous",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "exclude"
+    },
+    {
+      "review_batch": "additional_development_review",
+      "case_id": "medical-042-symptom",
+      "object_text": "cough",
+      "object_uri": "http://www.wikidata.org/entity/Q35805",
+      "evidence_support": "supports",
+      "wikidata_uri_identity": "correct",
+      "dbpedia_uri_identity": "correct",
+      "showcase_decision": "retain"
+    }
+  ],
+  "summary": {
+    "reviewed_claims": 16,
+    "retained_claims": 8,
+    "excluded_claims": 8,
+    "evidence_support": {
+      "supports": 11,
+      "does_not_support": 2,
+      "ambiguous": 3
+    },
+    "wikidata_uri_identity": {
+      "correct": 12,
+      "incorrect": 3,
+      "uncertain": 1
+    },
+    "dbpedia_uri_identity": {
+      "correct": 12,
+      "incorrect": 3,
+      "uncertain": 1
+    }
+  }
+}

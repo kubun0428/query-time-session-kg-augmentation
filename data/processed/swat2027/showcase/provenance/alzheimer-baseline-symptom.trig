@@ -1,0 +1,11 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:alzheimer-baseline-symptom> {
+  <urn:lodqa:activity:alzheimer-baseline-symptom:baseline-query> a prov:Activity ;
+    prov:used <urn:lodqa:snapshot:77c740c986e7f94a711f> .
+  <urn:lodqa:snapshot:77c740c986e7f94a711f> a prov:Entity ;
+    lodqa:sourceVersion "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174" .
+}

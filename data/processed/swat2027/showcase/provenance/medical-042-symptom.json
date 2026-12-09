@@ -1,0 +1,34 @@
+{
+  "baseline_source": null,
+  "claims": [
+    {
+      "activity_ended_at": "2026-09-04T16:12:42.265901+00:00",
+      "aligned_object_uris": [
+        "http://dbpedia.org/resource/Cough"
+      ],
+      "claim_id": "urn:lodqa:claim:356ebac3217d867b008b",
+      "evidence_entities": [
+        "urn:lodqa:evidence:ev-40fb060c5d29e56f"
+      ],
+      "generated_at": "2026-09-04T16:12:42.265901+00:00",
+      "generation_activity": "urn:lodqa:activity:356ebac3217d867b008b",
+      "object_uri": "http://www.wikidata.org/entity/Q35805",
+      "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+      "subject_uri": "http://www.wikidata.org/entity/Q164952"
+    }
+  ],
+  "lodqa_terms": [
+    "lodqa:alignedObject"
+  ],
+  "named_graph": "urn:lodqa:showcase:medical-042-symptom",
+  "prov_o_terms": [
+    "prov:Entity",
+    "prov:Activity",
+    "prov:wasDerivedFrom",
+    "prov:wasGeneratedBy",
+    "prov:used",
+    "prov:generatedAtTime",
+    "prov:endedAtTime"
+  ],
+  "schema_version": "showcase-provenance-v1"
+}

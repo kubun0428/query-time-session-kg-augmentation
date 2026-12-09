@@ -1,0 +1,23 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:medical-004-treatment> {
+  <http://www.wikidata.org/entity/Q5747886> <http://www.wikidata.org/prop/direct/P2176> <http://www.wikidata.org/entity/Q412205> .
+  <urn:lodqa:claim:7c088b3b67ed00c81843> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q5747886> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P2176> ;
+    rdf:object <http://www.wikidata.org/entity/Q412205> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Bisphosphonate> ;
+    prov:generatedAtTime "2026-09-04T16:12:41.772099+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:7c088b3b67ed00c81843> .
+  <urn:lodqa:activity:7c088b3b67ed00c81843> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:41.772099+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-83a2a1300719ac60> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Heterotopic_ossification> ;
+    lodqa:sourceVersion "1366889845" ;
+    lodqa:sentence "Bisphosphonates are the FDA approved medication for prevention and treatment of heterotopic ossification; they work by preventing bone growth in joints and soft tissues." .
+  <urn:lodqa:claim:7c088b3b67ed00c81843> prov:wasDerivedFrom <urn:lodqa:evidence:ev-83a2a1300719ac60> .
+  <urn:lodqa:activity:7c088b3b67ed00c81843> prov:used <urn:lodqa:evidence:ev-83a2a1300719ac60> .
+}

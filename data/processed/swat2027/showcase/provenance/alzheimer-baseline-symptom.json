@@ -1,0 +1,82 @@
+{
+  "baseline_source": {
+    "adapter_id": "wikidata-json-snapshot",
+    "answer_count": 11,
+    "answers": [
+      {
+        "description": "",
+        "label": "memory loss that disrupts daily life",
+        "uri": "http://www.wikidata.org/entity/Q30141616"
+      },
+      {
+        "description": "",
+        "label": "confusion with time and space",
+        "uri": "http://www.wikidata.org/entity/Q30141302"
+      },
+      {
+        "description": "",
+        "label": "challenges in planning or solving problems",
+        "uri": "http://www.wikidata.org/entity/Q30141343"
+      },
+      {
+        "description": "",
+        "label": "difficulty completing familiar tasks at home, at work or at leisure",
+        "uri": "http://www.wikidata.org/entity/Q30141359"
+      },
+      {
+        "description": "",
+        "label": "trouble understanding visual images and spatial relationships",
+        "uri": "http://www.wikidata.org/entity/Q30141517"
+      },
+      {
+        "description": "",
+        "label": "decreased or poor judgment",
+        "uri": "http://www.wikidata.org/entity/Q30141399"
+      },
+      {
+        "description": "",
+        "label": "withdrawal from work or social activities",
+        "uri": "http://www.wikidata.org/entity/Q30141432"
+      },
+      {
+        "description": "",
+        "label": "problems with words in speaking or writing",
+        "uri": "http://www.wikidata.org/entity/Q30141385"
+      },
+      {
+        "description": "",
+        "label": "changes in mood and personality",
+        "uri": "http://www.wikidata.org/entity/Q30141414"
+      },
+      {
+        "description": "",
+        "label": "misplacing things and losing the ability to retrace steps",
+        "uri": "http://www.wikidata.org/entity/Q30141588"
+      },
+      {
+        "description": "long-term brain disorder causing personality changes and impaired memory, reasoning, and social function",
+        "label": "dementia",
+        "uri": "http://www.wikidata.org/entity/Q83030"
+      }
+    ],
+    "external_request_count": 0,
+    "query": "<http://www.wikidata.org/entity/Q11081> <http://www.wikidata.org/prop/direct/P780> ?answer",
+    "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+    "status": "answer"
+  },
+  "claims": [],
+  "lodqa_terms": [
+    "lodqa:alignedObject"
+  ],
+  "named_graph": "urn:lodqa:showcase:alzheimer-baseline-symptom",
+  "prov_o_terms": [
+    "prov:Entity",
+    "prov:Activity",
+    "prov:wasDerivedFrom",
+    "prov:wasGeneratedBy",
+    "prov:used",
+    "prov:generatedAtTime",
+    "prov:endedAtTime"
+  ],
+  "schema_version": "showcase-provenance-v1"
+}

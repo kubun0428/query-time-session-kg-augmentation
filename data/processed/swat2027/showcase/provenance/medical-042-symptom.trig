@@ -1,0 +1,23 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:medical-042-symptom> {
+  <http://www.wikidata.org/entity/Q164952> <http://www.wikidata.org/prop/direct/P780> <http://www.wikidata.org/entity/Q35805> .
+  <urn:lodqa:claim:356ebac3217d867b008b> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q164952> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P780> ;
+    rdf:object <http://www.wikidata.org/entity/Q35805> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Cough> ;
+    prov:generatedAtTime "2026-09-04T16:12:42.265901+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:356ebac3217d867b008b> .
+  <urn:lodqa:activity:356ebac3217d867b008b> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:42.265901+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-40fb060c5d29e56f> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Malignant_histiocytosis> ;
+    lodqa:sourceVersion "1356629091" ;
+    lodqa:sentence "Signs and symptoms include cough , loss of appetite, weight loss, anemia, and difficulty breathing." .
+  <urn:lodqa:claim:356ebac3217d867b008b> prov:wasDerivedFrom <urn:lodqa:evidence:ev-40fb060c5d29e56f> .
+  <urn:lodqa:activity:356ebac3217d867b008b> prov:used <urn:lodqa:evidence:ev-40fb060c5d29e56f> .
+}

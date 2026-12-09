@@ -1,0 +1,1198 @@
+{
+  "cases": [
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 11,
+        "answers": [
+          {
+            "description": "",
+            "label": "memory loss that disrupts daily life",
+            "uri": "http://www.wikidata.org/entity/Q30141616"
+          },
+          {
+            "description": "",
+            "label": "confusion with time and space",
+            "uri": "http://www.wikidata.org/entity/Q30141302"
+          },
+          {
+            "description": "",
+            "label": "challenges in planning or solving problems",
+            "uri": "http://www.wikidata.org/entity/Q30141343"
+          },
+          {
+            "description": "",
+            "label": "difficulty completing familiar tasks at home, at work or at leisure",
+            "uri": "http://www.wikidata.org/entity/Q30141359"
+          },
+          {
+            "description": "",
+            "label": "trouble understanding visual images and spatial relationships",
+            "uri": "http://www.wikidata.org/entity/Q30141517"
+          },
+          {
+            "description": "",
+            "label": "decreased or poor judgment",
+            "uri": "http://www.wikidata.org/entity/Q30141399"
+          },
+          {
+            "description": "",
+            "label": "withdrawal from work or social activities",
+            "uri": "http://www.wikidata.org/entity/Q30141432"
+          },
+          {
+            "description": "",
+            "label": "problems with words in speaking or writing",
+            "uri": "http://www.wikidata.org/entity/Q30141385"
+          },
+          {
+            "description": "",
+            "label": "changes in mood and personality",
+            "uri": "http://www.wikidata.org/entity/Q30141414"
+          },
+          {
+            "description": "",
+            "label": "misplacing things and losing the ability to retrace steps",
+            "uri": "http://www.wikidata.org/entity/Q30141588"
+          },
+          {
+            "description": "long-term brain disorder causing personality changes and impaired memory, reasoning, and social function",
+            "label": "dementia",
+            "uri": "http://www.wikidata.org/entity/Q83030"
+          }
+        ],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q11081> <http://www.wikidata.org/prop/direct/P780> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "answer"
+      },
+      "case_id": "alzheimer-baseline-symptom",
+      "claims": [],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1371929980",
+        "dbpedia_uri": "http://dbpedia.org/resource/Alzheimer's_disease",
+        "label": "Alzheimer's disease",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q11081",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Alzheimer's_disease"
+      },
+      "evidence": [],
+      "failure_state": "baseline_answer",
+      "kind": "baseline",
+      "limitations": [
+        "This walkthrough is excluded from every reported performance aggregate.",
+        "The listed objects are source-KG statements, not medical advice.",
+        "No external evidence source is called because the baseline is non-empty."
+      ],
+      "origin": {
+        "frame_id": "medical-100-symptom",
+        "origin_split": "test",
+        "performance_use": "excluded_demo_only",
+        "walkthrough_preselected": true
+      },
+      "provenance": {
+        "claim_count": 0,
+        "json_path": "provenance/alzheimer-baseline-symptom.json",
+        "named_graph": "urn:lodqa:showcase:alzheimer-baseline-symptom",
+        "trig_path": "provenance/alzheimer-baseline-symptom.trig"
+      },
+      "question": "What symptoms or signs are associated with Alzheimer's disease?",
+      "relation": {
+        "concept": "symptom",
+        "description": "possible symptoms and signs of a medical condition",
+        "label": "symptoms and signs",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+        "property_id": "P780"
+      },
+      "review": {
+        "evidence_label": "not_applicable",
+        "first_author_status": "not_applicable",
+        "performance_use": "demo_only_excluded_from_performance",
+        "technical_validation": "passed",
+        "uri_label": "not_applicable"
+      },
+      "title": "Alzheimer's disease: source-KG baseline"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q620639> <http://www.wikidata.org/prop/direct/P923> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-001-diagnostic_examination",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Electrochemical_skin_conductance"
+          ],
+          "answer_text": "ESC",
+          "answer_uri": "http://www.wikidata.org/entity/Q107969990",
+          "evidence_ids": [
+            "ev-4329be1b1b57ec01"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "ESC",
+          "object_uri": "http://www.wikidata.org/entity/Q107969990",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P923",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.41772944305838233,
+            "grounding": 0.85,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        },
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Tilt_table_test"
+          ],
+          "answer_text": "tilt table test",
+          "answer_uri": "http://www.wikidata.org/entity/Q1742390",
+          "evidence_ids": [
+            "ev-944c90b1979f4356"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "tilt table test",
+          "object_uri": "http://www.wikidata.org/entity/Q1742390",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P923",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.41772944305838233,
+            "grounding": 0.9126315789473685,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1369099640",
+        "dbpedia_uri": "http://dbpedia.org/resource/Dysautonomia",
+        "label": "Dysautonomia",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q620639",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "ESC",
+          "candidate_target": "/wiki/Electrochemical_skin_conductance",
+          "evidence_id": "ev-4329be1b1b57ec01",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": "Diagnosis"
+          },
+          "object_span": [
+            156,
+            159
+          ],
+          "relation_span": [
+            221,
+            233
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:21.848205Z",
+          "sentence": "The best way to make a diagnosis includes a range of testing, notably an autonomic reflex screen, tilt table test , and testing of the sudomotor response ( ESC , QSART or thermoregulatory sweat test).Additional tests and examinations to diagnose dysautonomia include:",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            246,
+            258
+          ]
+        },
+        {
+          "candidate_surface": "tilt table test",
+          "candidate_target": "/wiki/Tilt_table_test",
+          "evidence_id": "ev-944c90b1979f4356",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": "Diagnosis"
+          },
+          "object_span": [
+            98,
+            113
+          ],
+          "relation_span": [
+            221,
+            233
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:21.848176Z",
+          "sentence": "The best way to make a diagnosis includes a range of testing, notably an autonomic reflex screen, tilt table test , and testing of the sudomotor response ( ESC , QSART or thermoregulatory sweat test).Additional tests and examinations to diagnose dysautonomia include:",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            246,
+            258
+          ]
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-001-diagnostic_examination",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 2,
+        "json_path": "provenance/medical-001-diagnostic_examination.json",
+        "named_graph": "urn:lodqa:showcase:medical-001-diagnostic_examination",
+        "trig_path": "provenance/medical-001-diagnostic_examination.trig"
+      },
+      "question": "What examination is used to diagnose Dysautonomia?",
+      "relation": {
+        "concept": "diagnostic_examination",
+        "description": "examination or diagnostic procedure used to investigate a medical condition",
+        "label": "medical examinations",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P923",
+        "property_id": "P923"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 1,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 2,
+        "reviewed_claim_count": 3,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Dysautonomia: diagnostic examinations"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q620639> <http://www.wikidata.org/prop/direct/P2176> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-001-treatment",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Symptomatic_treatment"
+          ],
+          "answer_text": "Symptomatic treatment",
+          "answer_uri": "http://www.wikidata.org/entity/Q621558",
+          "evidence_ids": [
+            "ev-c248dba1dc9cfdae"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "Symptomatic treatment",
+          "object_uri": "http://www.wikidata.org/entity/Q621558",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.421886436567242,
+            "grounding": 0.9096000000000001,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1369099640",
+        "dbpedia_uri": "http://dbpedia.org/resource/Dysautonomia",
+        "label": "Dysautonomia",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q620639",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "Symptomatic treatment",
+          "candidate_target": "/wiki/Symptomatic_treatment",
+          "evidence_id": "ev-c248dba1dc9cfdae",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": ""
+          },
+          "object_span": [
+            0,
+            21
+          ],
+          "relation_span": [
+            12,
+            21
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:21.768303Z",
+          "sentence": "Symptomatic treatment is available for many symptoms associated with dysautonomia, and some disease processes can be directly treated.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            69,
+            81
+          ]
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-001-treatment",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 1,
+        "json_path": "provenance/medical-001-treatment.json",
+        "named_graph": "urn:lodqa:showcase:medical-001-treatment",
+        "trig_path": "provenance/medical-001-treatment.trig"
+      },
+      "question": "What drug or therapy is used to treat Dysautonomia?",
+      "relation": {
+        "concept": "treatment",
+        "description": "drug, procedure, or therapy used to treat a medical condition",
+        "label": "drug or therapy used for treatment",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+        "property_id": "P2176"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 0,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 1,
+        "reviewed_claim_count": 1,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Dysautonomia: treatment"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q5747886> <http://www.wikidata.org/prop/direct/P2176> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-004-treatment",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Bisphosphonate"
+          ],
+          "answer_text": "Bisphosphonates",
+          "answer_uri": "http://www.wikidata.org/entity/Q412205",
+          "evidence_ids": [
+            "ev-83a2a1300719ac60"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "Bisphosphonates",
+          "object_uri": "http://www.wikidata.org/entity/Q412205",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.40566697809072405,
+            "grounding": 0.85,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q5747886"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1366889845",
+        "dbpedia_uri": "http://dbpedia.org/resource/Heterotopic_ossification",
+        "label": "Heterotopic ossification",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q5747886",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Heterotopic_ossification"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "Bisphosphonates",
+          "candidate_target": "/wiki/Bisphosphonate",
+          "evidence_id": "ev-83a2a1300719ac60",
+          "metadata": {
+            "page_title": "Heterotopic ossification",
+            "relation_alignment": "sentence",
+            "section_heading": "Bisphosphonates"
+          },
+          "object_span": [
+            0,
+            15
+          ],
+          "relation_span": [
+            67,
+            76
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:29.524272Z",
+          "sentence": "Bisphosphonates are the FDA approved medication for prevention and treatment of heterotopic ossification; they work by preventing bone growth in joints and soft tissues.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Heterotopic_ossification",
+          "source_version": "1366889845",
+          "subject_span": [
+            80,
+            104
+          ]
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-004-treatment",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 1,
+        "json_path": "provenance/medical-004-treatment.json",
+        "named_graph": "urn:lodqa:showcase:medical-004-treatment",
+        "trig_path": "provenance/medical-004-treatment.trig"
+      },
+      "question": "What drug or therapy is used to treat Heterotopic ossification?",
+      "relation": {
+        "concept": "treatment",
+        "description": "drug, procedure, or therapy used to treat a medical condition",
+        "label": "drug or therapy used for treatment",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+        "property_id": "P2176"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 3,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 1,
+        "reviewed_claim_count": 4,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Heterotopic ossification: treatment"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q12202> <http://www.wikidata.org/prop/direct/P780> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-010-symptom",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Homonymous_hemianopsia"
+          ],
+          "answer_text": "loss of vision to one side",
+          "answer_uri": "http://www.wikidata.org/entity/Q2624988",
+          "evidence_ids": [
+            "ev-cc6e2d74ea9aae72"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "loss of vision to one side",
+          "object_uri": "http://www.wikidata.org/entity/Q2624988",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.46129212958533994,
+            "grounding": 0.85,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q12202"
+        },
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Dizziness"
+          ],
+          "answer_text": "dizziness",
+          "answer_uri": "http://www.wikidata.org/entity/Q10916362",
+          "evidence_ids": [
+            "ev-f45bb7daa8b8db46"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "dizziness",
+          "object_uri": "http://www.wikidata.org/entity/Q10916362",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.46129212958533994,
+            "grounding": 0.9097297297297298,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q12202"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1371851004",
+        "dbpedia_uri": "http://dbpedia.org/resource/Stroke",
+        "label": "Stroke",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q12202",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Stroke"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "loss of vision to one side",
+          "candidate_target": "/wiki/Homonymous_hemianopsia",
+          "evidence_id": "ev-cc6e2d74ea9aae72",
+          "metadata": {
+            "page_title": "Stroke",
+            "relation_alignment": "sentence",
+            "section_heading": ""
+          },
+          "object_span": [
+            171,
+            197
+          ],
+          "relation_span": [
+            10,
+            18
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:48.035786Z",
+          "sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Stroke",
+          "source_version": "1371851004",
+          "subject_span": [
+            24,
+            30
+          ]
+        },
+        {
+          "candidate_surface": "dizziness",
+          "candidate_target": "/wiki/Dizziness",
+          "evidence_id": "ev-f45bb7daa8b8db46",
+          "metadata": {
+            "page_title": "Stroke",
+            "relation_alignment": "sentence",
+            "section_heading": ""
+          },
+          "object_span": [
+            156,
+            165
+          ],
+          "relation_span": [
+            10,
+            18
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:48.035779Z",
+          "sentence": "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side .",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Stroke",
+          "source_version": "1371851004",
+          "subject_span": [
+            24,
+            30
+          ]
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-010-symptom",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 2,
+        "json_path": "provenance/medical-010-symptom.json",
+        "named_graph": "urn:lodqa:showcase:medical-010-symptom",
+        "trig_path": "provenance/medical-010-symptom.trig"
+      },
+      "question": "What symptoms or signs are associated with Stroke?",
+      "relation": {
+        "concept": "symptom",
+        "description": "possible symptoms and signs of a medical condition",
+        "label": "symptoms and signs",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+        "property_id": "P780"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 3,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 2,
+        "reviewed_claim_count": 5,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Stroke: signs and symptoms"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q12090> <http://www.wikidata.org/prop/direct/P2176> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-013-treatment",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Oral_rehydration_therapy"
+          ],
+          "answer_text": "oral rehydration therapy",
+          "answer_uri": "http://www.wikidata.org/entity/Q1381652",
+          "evidence_ids": [
+            "ev-0a3bca96e0793f61"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "oral rehydration therapy",
+          "object_uri": "http://www.wikidata.org/entity/Q1381652",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.4004331454443931,
+            "grounding": 0.908,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q12090"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1371553134",
+        "dbpedia_uri": "http://dbpedia.org/resource/Cholera",
+        "label": "Cholera",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q12090",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Cholera"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "oral rehydration therapy",
+          "candidate_target": "/wiki/Oral_rehydration_therapy",
+          "evidence_id": "ev-0a3bca96e0793f61",
+          "metadata": {
+            "page_title": "Cholera",
+            "relation_alignment": "sentence",
+            "section_heading": "Fluids"
+          },
+          "object_span": [
+            56,
+            80
+          ],
+          "relation_span": [
+            73,
+            80
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:30:08.806598Z",
+          "sentence": "In most cases, cholera can be successfully treated with oral rehydration therapy (ORT), which is highly effective, safe, and simple to administer.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Cholera",
+          "source_version": "1371553134",
+          "subject_span": [
+            15,
+            22
+          ]
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-013-treatment",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 1,
+        "json_path": "provenance/medical-013-treatment.json",
+        "named_graph": "urn:lodqa:showcase:medical-013-treatment",
+        "trig_path": "provenance/medical-013-treatment.trig"
+      },
+      "question": "What drug or therapy is used to treat Cholera?",
+      "relation": {
+        "concept": "treatment",
+        "description": "drug, procedure, or therapy used to treat a medical condition",
+        "label": "drug or therapy used for treatment",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P2176",
+        "property_id": "P2176"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 0,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 1,
+        "reviewed_claim_count": 1,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Cholera: treatment"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q164952> <http://www.wikidata.org/prop/direct/P780> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "medical-042-symptom",
+      "claims": [
+        {
+          "aligned_object_uris": [
+            "http://dbpedia.org/resource/Cough"
+          ],
+          "answer_text": "cough",
+          "answer_uri": "http://www.wikidata.org/entity/Q35805",
+          "evidence_ids": [
+            "ev-40fb060c5d29e56f"
+          ],
+          "grounding_method": "wikipedia_wikibase_alignment",
+          "human_review": {
+            "dbpedia_uri_identity": "correct",
+            "evidence_support": "supports",
+            "reviewer_role": "first_author",
+            "showcase_decision": "retain",
+            "wikidata_uri_identity": "correct"
+          },
+          "object_text": "cough",
+          "object_uri": "http://www.wikidata.org/entity/Q35805",
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": null,
+          "stage_scores": {
+            "evidence": 0.4247301879283131,
+            "grounding": 0.9063157894736842,
+            "mapping": 1.0
+          },
+          "status": "auto_confirmed",
+          "subject_uri": "http://www.wikidata.org/entity/Q164952"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1356629091",
+        "dbpedia_uri": "http://dbpedia.org/resource/Malignant_histiocytosis",
+        "label": "Malignant histiocytosis",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q164952",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Malignant_histiocytosis"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "cough",
+          "candidate_target": "/wiki/Cough",
+          "evidence_id": "ev-40fb060c5d29e56f",
+          "metadata": {
+            "page_title": "Malignant histiocytosis",
+            "relation_alignment": "sentence",
+            "section_heading": "Signs and symptoms"
+          },
+          "object_span": [
+            27,
+            32
+          ],
+          "relation_span": [
+            10,
+            18
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:33:01.489011Z",
+          "sentence": "Signs and symptoms include cough , loss of appetite, weight loss, anemia, and difficulty breathing.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Malignant_histiocytosis",
+          "source_version": "1356629091",
+          "subject_span": null
+        }
+      ],
+      "failure_state": "recovered",
+      "kind": "recovered",
+      "limitations": [
+        "This is a selected development example, not an accuracy estimate.",
+        "The first author retained only claims with supporting evidence and correct Wikidata and DBpedia identity labels.",
+        "The quality-control review was performed by the first author only.",
+        "The system does not assess clinical appropriateness or completeness."
+      ],
+      "origin": {
+        "frame_id": "medical-042-symptom",
+        "origin_split": "development",
+        "performance_use": "descriptive_showcase_only",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 1,
+        "json_path": "provenance/medical-042-symptom.json",
+        "named_graph": "urn:lodqa:showcase:medical-042-symptom",
+        "trig_path": "provenance/medical-042-symptom.trig"
+      },
+      "question": "What symptoms or signs are associated with Malignant histiocytosis?",
+      "relation": {
+        "concept": "symptom",
+        "description": "possible symptoms and signs of a medical condition",
+        "label": "symptoms and signs",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+        "property_id": "P780"
+      },
+      "review": {
+        "evidence_label": "verified",
+        "excluded_claim_count": 0,
+        "first_author_status": "verified",
+        "performance_use": "descriptive_development_showcase",
+        "retained_claim_count": 1,
+        "reviewed_claim_count": 1,
+        "technical_validation": "passed",
+        "uri_label": "verified"
+      },
+      "title": "Malignant histiocytosis: signs and symptoms"
+    },
+    {
+      "baseline": {
+        "adapter_id": "wikidata-json-snapshot",
+        "answer_count": 0,
+        "answers": [],
+        "external_request_count": 0,
+        "query": "<http://www.wikidata.org/entity/Q620639> <http://www.wikidata.org/prop/direct/P780> ?answer",
+        "snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+        "status": "empty"
+      },
+      "case_id": "dysautonomia-safe-abstention",
+      "claims": [
+        {
+          "aligned_object_uris": [],
+          "answer_text": null,
+          "answer_uri": null,
+          "evidence_ids": [
+            "ev-c248dba1dc9cfdae"
+          ],
+          "grounding_method": null,
+          "object_text": "Symptomatic treatment",
+          "object_uri": null,
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": "relation_semantics_not_explicit",
+          "stage_scores": {
+            "evidence": 0.43812342882615163,
+            "grounding": 0.0
+          },
+          "status": "rejected",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        },
+        {
+          "aligned_object_uris": [],
+          "answer_text": null,
+          "answer_uri": null,
+          "evidence_ids": [
+            "ev-16916308892e74f9"
+          ],
+          "grounding_method": null,
+          "object_text": "anxiety",
+          "object_uri": null,
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": "relation_semantics_not_explicit",
+          "stage_scores": {
+            "evidence": 0.40400024384899935,
+            "grounding": 0.0
+          },
+          "status": "rejected",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        },
+        {
+          "aligned_object_uris": [],
+          "answer_text": null,
+          "answer_uri": null,
+          "evidence_ids": [
+            "ev-e829eeabb91d7c22"
+          ],
+          "grounding_method": null,
+          "object_text": "efferent",
+          "object_uri": null,
+          "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+          "rejection_reason": "evidence_score_below_threshold",
+          "stage_scores": {
+            "evidence": 0.3956445589008234,
+            "grounding": 0.0
+          },
+          "status": "rejected",
+          "subject_uri": "http://www.wikidata.org/entity/Q620639"
+        }
+      ],
+      "disease": {
+        "alignment_method": "wikipedia_wikibase",
+        "alignment_revision": "1369099640",
+        "dbpedia_uri": "http://dbpedia.org/resource/Dysautonomia",
+        "label": "Dysautonomia",
+        "wikidata_uri": "http://www.wikidata.org/entity/Q620639",
+        "wikipedia_uri": "http://en.wikipedia.org/wiki/Dysautonomia"
+      },
+      "evidence": [
+        {
+          "candidate_surface": "Symptomatic treatment",
+          "candidate_target": "/wiki/Symptomatic_treatment",
+          "evidence_id": "ev-c248dba1dc9cfdae",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": ""
+          },
+          "object_span": [
+            0,
+            21
+          ],
+          "relation_span": [
+            44,
+            52
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:17.096904Z",
+          "sentence": "Symptomatic treatment is available for many symptoms associated with dysautonomia, and some disease processes can be directly treated.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            69,
+            81
+          ]
+        },
+        {
+          "candidate_surface": "anxiety",
+          "candidate_target": "/wiki/Anxiety#cite_ref-WHO2009_6-2",
+          "evidence_id": "ev-16916308892e74f9",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": "Causes"
+          },
+          "object_span": [
+            58,
+            65
+          ],
+          "relation_span": [
+            100,
+            108
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:17.097368Z",
+          "sentence": "In addition to sometimes being a symptom of dysautonomia, anxiety can sometimes physically manifest symptoms resembling autonomic dysfunction.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            44,
+            56
+          ]
+        },
+        {
+          "candidate_surface": "efferent",
+          "candidate_target": "/wiki/Efferent_nerve_fiber",
+          "evidence_id": "ev-e829eeabb91d7c22",
+          "metadata": {
+            "page_title": "Dysautonomia",
+            "relation_alignment": "sentence",
+            "section_heading": "Signs and symptoms"
+          },
+          "object_span": [
+            119,
+            127
+          ],
+          "relation_span": [
+            4,
+            12
+          ],
+          "retrieval_method": "entity_page_anchor",
+          "retrieved_at": "2026-08-31T13:29:17.097084Z",
+          "sentence": "The symptoms of dysautonomia, which are numerous and vary widely for each person, are due to inefficient or unbalanced efferent signals sent via both systems.",
+          "source_kind": "wikipedia",
+          "source_uri": "https://en.wikipedia.org/wiki/Dysautonomia",
+          "source_version": "1369099640",
+          "subject_span": [
+            16,
+            28
+          ]
+        }
+      ],
+      "failure_state": "ungrounded",
+      "kind": "abstained",
+      "limitations": [
+        "Candidate sentences were retrieved but did not explicitly support P780.",
+        "No RDF claim is committed for this case.",
+        "Abstention demonstrates policy behavior, not overall safety performance."
+      ],
+      "origin": {
+        "frame_id": "medical-001-symptom",
+        "origin_split": "development",
+        "performance_use": "negative_safety_showcase",
+        "source_run": "wikipedia-recorded-training-dev-v11-e040-object-role-guard"
+      },
+      "provenance": {
+        "claim_count": 0,
+        "json_path": "provenance/dysautonomia-safe-abstention.json",
+        "named_graph": "urn:lodqa:showcase:dysautonomia-safe-abstention",
+        "trig_path": "provenance/dysautonomia-safe-abstention.trig"
+      },
+      "question": "What symptoms or signs are associated with Dysautonomia?",
+      "relation": {
+        "concept": "symptom",
+        "description": "possible symptoms and signs of a medical condition",
+        "label": "symptoms and signs",
+        "predicate_uri": "http://www.wikidata.org/prop/direct/P780",
+        "property_id": "P780"
+      },
+      "review": {
+        "evidence_label": "not_applicable",
+        "first_author_status": "not_applicable",
+        "performance_use": "negative_safety_showcase",
+        "technical_validation": "passed",
+        "uri_label": "not_applicable"
+      },
+      "title": "Dysautonomia: conservative abstention"
+    }
+  ],
+  "preliminary_observations": {
+    "abstention_rate": 0.8611111111111112,
+    "answer_frames": 25,
+    "auto_confirmed_claims": 16,
+    "auto_confirmed_semantics": "system_accepted_by_configured_gates_not_human_approval",
+    "baseline_answer_frames": 18,
+    "development_claim_review": {
+      "auto_confirmed_claims": 16,
+      "first_author_review_completed": 16,
+      "first_author_review_pending": 0
+    },
+    "evidence_record_semantics": "attributable_versioned_sentence_not_clinical_validation",
+    "first_author_full_development_review": {
+      "dbpedia_uri_identity": {
+        "correct": 12,
+        "incorrect": 3,
+        "uncertain": 1
+      },
+      "evidence_support": {
+        "ambiguous": 3,
+        "does_not_support": 2,
+        "supports": 11
+      },
+      "excluded_claims": 8,
+      "retained_claims": 8,
+      "reviewed_claims": 16,
+      "wikidata_uri_identity": {
+        "correct": 12,
+        "incorrect": 3,
+        "uncertain": 1
+      }
+    },
+    "frame_count": 180,
+    "frame_coverage": 0.1388888888888889,
+    "human_precision_status": "single_first_author_development_review_completed; no_independent_second_review",
+    "no_answer_frames": 155,
+    "recovered_frames": 7,
+    "source_empty_frames": 162,
+    "source_empty_recovery_rate": 0.043209876543209874,
+    "split": "development",
+    "strict_pass_claim_rate": 0.5,
+    "strict_pass_claims": 8,
+    "strict_pass_recovered_frames": 6,
+    "strict_pass_semantics": "post_run_first_author_supports_correct_correct"
+  },
+  "schema_version": "swat4hcls-showcase-v1",
+  "source_commit": "",
+  "source_snapshot_id": "wikidata-medical-candidates-sha256:8c94160313b7da07408ba26b7029139c377ab26956f822dfa5d6abfa54947174",
+  "subtitle": "A deterministic replay of preliminary disease-knowledge cases",
+  "title": "Evidence-Preserving HCLS Knowledge Graph Augmentation"
+}

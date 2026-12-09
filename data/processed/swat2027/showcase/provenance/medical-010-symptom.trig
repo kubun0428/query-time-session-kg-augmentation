@@ -1,0 +1,39 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix lodqa: <urn:lodqa:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:lodqa:showcase:medical-010-symptom> {
+  <http://www.wikidata.org/entity/Q12202> <http://www.wikidata.org/prop/direct/P780> <http://www.wikidata.org/entity/Q10916362> .
+  <urn:lodqa:claim:58347dec7957b3dc54d2> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q12202> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P780> ;
+    rdf:object <http://www.wikidata.org/entity/Q10916362> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Dizziness> ;
+    prov:generatedAtTime "2026-09-04T16:12:42.034932+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:58347dec7957b3dc54d2> .
+  <urn:lodqa:activity:58347dec7957b3dc54d2> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:42.034932+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-f45bb7daa8b8db46> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Stroke> ;
+    lodqa:sourceVersion "1371851004" ;
+    lodqa:sentence "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side ." .
+  <urn:lodqa:claim:58347dec7957b3dc54d2> prov:wasDerivedFrom <urn:lodqa:evidence:ev-f45bb7daa8b8db46> .
+  <urn:lodqa:activity:58347dec7957b3dc54d2> prov:used <urn:lodqa:evidence:ev-f45bb7daa8b8db46> .
+  <http://www.wikidata.org/entity/Q12202> <http://www.wikidata.org/prop/direct/P780> <http://www.wikidata.org/entity/Q2624988> .
+  <urn:lodqa:claim:829522c69fae988b43ba> a prov:Entity ;
+    rdf:subject <http://www.wikidata.org/entity/Q12202> ;
+    rdf:predicate <http://www.wikidata.org/prop/direct/P780> ;
+    rdf:object <http://www.wikidata.org/entity/Q2624988> ;
+    lodqa:alignedObject <http://dbpedia.org/resource/Homonymous_hemianopsia> ;
+    prov:generatedAtTime "2026-09-04T16:12:42.034781+00:00"^^xsd:dateTime ;
+    prov:wasGeneratedBy <urn:lodqa:activity:829522c69fae988b43ba> .
+  <urn:lodqa:activity:829522c69fae988b43ba> a prov:Activity ;
+    prov:endedAtTime "2026-09-04T16:12:42.034781+00:00"^^xsd:dateTime .
+  <urn:lodqa:evidence:ev-cc6e2d74ea9aae72> a prov:Entity ;
+    prov:wasDerivedFrom <https://en.wikipedia.org/wiki/Stroke> ;
+    lodqa:sourceVersion "1371851004" ;
+    lodqa:sentence "Signs and symptoms of a stroke may include facial drooping , inability to walk, move or feel on one side of the body , problems understanding or speaking , dizziness , or loss of vision to one side ." .
+  <urn:lodqa:claim:829522c69fae988b43ba> prov:wasDerivedFrom <urn:lodqa:evidence:ev-cc6e2d74ea9aae72> .
+  <urn:lodqa:activity:829522c69fae988b43ba> prov:used <urn:lodqa:evidence:ev-cc6e2d74ea9aae72> .
+}
